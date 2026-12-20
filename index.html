@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./svg/mark-petal-6.svg" />
+    <title>IconVault</title>
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem('gv-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    </script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><img src="./svg/mark-petal-6.svg" alt="" width="28" height="28" /><span>IconVault</span></div>
+      <div class="search">
+        <div class="search-box" id="searchBox">
+          <svg class="search-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+          <div class="chips" id="activeChips"></div>
+          <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search tags or names: rocket, weather blue…" aria-label="Search assets" />
+          <kbd class="hint">/</kbd>
+        </div>
+        <div class="suggest" id="suggest" role="listbox" hidden></div>
+      </div>
+      <button class="icon-btn" id="themeBtn" title="Toggle dark / light theme" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z"/></svg>
+      </button>
+    </header>
+    <nav class="tabs" id="tabs" aria-label="Categories"></nav>
+    <div class="toolbar"><div class="popular" id="popular"></div><div class="count" id="count"></div></div>
+    <main id="gridWrap" class="grid-wrap"><div id="grid" class="grid"></div><p class="empty" id="empty" hidden>No assets match. Try fewer terms.</p></main>
+    <div class="modal" id="modal" hidden></div>
+    <div class="toast" id="toast" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

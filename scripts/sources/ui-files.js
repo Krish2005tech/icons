@@ -1,0 +1,55 @@
+import { uiIcons } from '../lib.js';
+
+const F = 'M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z;M14 3v6h6';
+const FD = 'M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z';
+const CB = 'r 8 2 8 4 1;M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2';
+
+export const raw = [
+  ['file', 'file document page', F],
+  ['file-text', 'file text document', `${F};M8 13h8;M8 17h5`],
+  ['file-plus', 'file new add', `${F};M12 12v6;M9 15h6`],
+  ['file-minus', 'file remove delete', `${F};M9 15h6`],
+  ['file-check', 'file approved done', `${F};M9 15l2 2 4-4`],
+  ['file-x', 'file error rejected', `${F};M10 13l4 4;M14 13l-4 4`],
+  ['file-code', 'file code source', `${F};M10 12l-2 2.5 2 2.5;M14 12l2 2.5-2 2.5`],
+  ['file-image', 'file image photo', `${F};c 9.5 12.5 1.5;M19.5 16.5l-3-3L9 21`],
+  ['file-music', 'file audio music', `${F};c 10 17 2;M12 17v-6l3 1`],
+  ['file-video', 'file video movie', `${F};M10 12.5v5l4.5-2.5z`],
+  ['file-lock', 'file locked private', `${F};r 9 14 6 4.5 1;M10.5 14v-1.5a1.5 1.5 0 0 1 3 0V14`],
+  ['file-search', 'file search find', `${F};c 11.5 14.5 2.5;M13.3 16.3L16 19`],
+  ['file-download', 'file download save', `${F};M12 11v7;M9 15l3 3 3-3`],
+  ['file-upload', 'file upload import', `${F};M12 18v-7;M9 14l3-3 3 3`],
+  ['file-chart', 'file report chart', `${F};M8 18v-3;M12 18v-6;M16 18v-4`],
+  ['file-spreadsheet', 'file spreadsheet table', `${F};r 8 12 8 6 0;M12 12v6;M8 15h8`],
+  ['file-zip', 'file zip archive', `${F};M10 4v1;M10 7v1;M10 10v1;r 9 13 2 3 0.5`],
+  ['file-signature', 'file sign contract', `${F};M8 17c1.5-2 2.5-2 3 0s1.5 1 2.5-.5 1.5 0 2.5.5`],
+  ['files', 'files stack copies', 'M15 2H9a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2V7z;M15 2v5h5;M4 7v12a2 2 0 0 0 2 2h9'],
+  ['folder', 'folder directory storage', FD],
+  ['folder-open', 'folder open browse', 'M3 17V7a2 2 0 0 1 2-2h4l2 2h7a2 2 0 0 1 2 2v1;M3 17l2.5-6.2A1.5 1.5 0 0 1 6.9 10H21l-3 8H4a1 1 0 0 1-1-1z'],
+  ['folder-plus', 'folder new add', `${FD};M12 10v6;M9 13h6`],
+  ['folder-minus', 'folder remove delete', `${FD};M9 13h6`],
+  ['folder-check', 'folder done synced', `${FD};M9 13l2 2 4-4`],
+  ['folder-lock', 'folder locked private', `${FD};r 9.5 12 5 4 1;M10.5 12v-1a1.5 1.5 0 0 1 3 0v1`],
+  ['folder-star', 'folder favorite starred', `${FD};M12 9.5l1 2 2.2.3-1.6 1.5.4 2.2-2-1-2 1 .4-2.2-1.6-1.5 2.2-.3z`],
+  ['archive-box', 'archive box storage', 'r 3 4 18 4 1;M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8;M10 12h4'],
+  ['clipboard', 'clipboard paste board', CB],
+  ['clipboard-check', 'clipboard checklist done', `${CB};M9 14l2 2 4-4`],
+  ['clipboard-list', 'clipboard list tasks', `${CB};M9 11h6;M9 14.5h6;M9 18h4`],
+  ['sticky-note', 'note sticky memo', 'M4 4h16v10l-6 6H4z;M14 20v-6h6'],
+  ['notebook', 'notebook journal notes', 'r 5 3 15 18 2;M9 3v18;M3 8h3;M3 12h3;M3 16h3'],
+  ['book-open', 'book reading open', 'M2 5h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z;M22 5h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z'],
+  ['book', 'book library read', 'M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z;M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5'],
+  ['bookmark', 'bookmark save mark', 'M6 3h12v18l-6-4-6 4z'],
+  ['bookmark-plus', 'bookmark add save', 'M6 3h12v18l-6-4-6 4z;M12 7v6;M9 10h6'],
+  ['paperclip', 'paperclip attachment attach', 'M21 11l-8.5 8.5a5 5 0 0 1-7-7L14 4a3.5 3.5 0 0 1 5 5l-8.5 8.5a2 2 0 0 1-3-3L15 7'],
+  ['link', 'link chain url', 'M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7;M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7'],
+  ['unlink', 'unlink broken chain', 'M18.8 13.4l1.7-1.7a5 5 0 0 0-7-7l-1.7 1.7;M5.2 10.6l-1.7 1.7a5 5 0 0 0 7 7l1.7-1.7;M8 2v3;M2 8h3;M16 22v-3;M22 16h-3'],
+  ['printer', 'printer print paper', 'M6 9V3h12v6;r 3 9 18 8 2;M6 14h12v7H6z'],
+  ['trash', 'trash delete bin', 'M3 6h18;M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2;M5 6l1 14a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2l1-14;M10 11v6;M14 11v6'],
+  ['floppy-disk', 'save floppy disk', 'M5 3h11l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z;M7 3v5h8V3;r 7 13 10 8 0'],
+  ['copy', 'copy duplicate clone', 'r 9 9 12 12 2;M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1'],
+  ['scissors', 'scissors cut trim', 'c 6 6 3;c 6 18 3;M8.1 8.1L20 20;M8.1 15.9L20 4'],
+  ['inbox', 'inbox tray messages', 'M22 12h-6l-2 3h-4l-2-3H2;M5.5 5h13l3.5 7v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6z'],
+];
+
+export default uiIcons(raw, 'file');
